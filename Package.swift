@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Headless",
-            url: "https://github.com/theminesec/ms-registry-ios/releases/download/1.2.6/Headless.xcframework.zip",
-            checksum: "379511dde6c82c584746dad9a4c8e0e8e17e68e2bf447a434f7a53ddb7256864"
+            url: "https://github.com/theminesec/ms-registry-ios/releases/download/1.2.7/Headless.xcframework.zip",
+            checksum: "58f09c5a0cf22034bb26aa015c19ab7fbfcbf543dabc9f4e04e2f82e167320ac"
         )
     ]
 )
